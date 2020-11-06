@@ -202,38 +202,38 @@ Rumus menghitung jumlah IP Address dalam subnet mask
 
 10. 172.16.1.1/27
 
-   2’(32-27) = 2’5 = 32 
+    2’(32-27) = 2’5 = 32 
 
-   Seluruh host = 32 – 2 = 30 (1 untuk Network ID dan 1 untuk Broadcast)
+    Seluruh host = 32 – 2 = 30 (1 untuk Network ID dan 1 untuk Broadcast)
 
-   Network = 172.16.1.0
+    Network = 172.16.1.0
 
-   Broadcast = 172.16.1.31
+    Broadcast = 172.16.1.31
 
-   Hostmin = 172.16.1.1
+    Hostmin = 172.16.1.1
 
-   Hostmax = 172.16.1.30
+    Hostmax = 172.16.1.30
 
-   Range IP yang aktif = 172.16.1.1 – 172.16.1.30
+    Range IP yang aktif = 172.16.1.1 – 172.16.1.30
 
-   Subnetmask = 255.255.255.(256 – 32) = 255.255.255.224
+    Subnetmask = 255.255.255.(256 – 32) = 255.255.255.224
 
 
 11. 192.168.20.1/28
 
-   2’(32-28) = 2’4 = 16 
+    2’(32-28) = 2’4 = 16 
 
-   Seluruh host = 16 – 2 = 14 (1 untuk Network ID dan 1 untuk Broadcast)
+    Seluruh host = 16 – 2 = 14 (1 untuk Network ID dan 1 untuk Broadcast)
 
-   Network = 192.168.20.0
+    Network = 192.168.20.0
 
-   Broadcast = 192.168.20.15
+    Broadcast = 192.168.20.15
 
-   Hostmin = 192.168.20.1
+    Hostmin = 192.168.20.1
 
-   Hostmax = 192.168.20.14
+    Hostmax = 192.168.20.14
 
-   Range IP yang aktif = 192.168.20.1 – 192.168.20.14
+    Range IP yang aktif = 192.168.20.1 – 192.168.20.14
 
-   Subnetmask = 255.255.255.(256 – 16) = 255.255.255.240
+    Subnetmask = 255.255.255.(256 – 16) = 255.255.255.240
 
