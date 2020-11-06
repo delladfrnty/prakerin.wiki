@@ -36,4 +36,4 @@ Jika sudah memasukkan DVD Binary Linux lalu tekan enter dan tunggu sampai pengin
 
 6. Masukkan perintah **git --version** untuk melihat apakah installasi telah berhasil atau belum. Jika seperti pada gambar dibawah ini maka git telah berhasil diinstall
 
-![](https://1.bp.blogspot.com/-RTOfsFayEi4/X6VyxgWX6MI/AAAAAAAAAuY/N_J_cW-2ZIIosDRNOQXNUpXayMRC6de7gCLcBGAsYHQ/s799/Screenshot_9.png)
+![](https://1.bp.blogspot.com/-9BGAOjPU-DU/X6VyxqnhHlI/AAAAAAAAAuc/aN-XYdqXjn0WOlAByzxDEfFK1lBh3SkAQCLcBGAsYHQ/s753/Screenshot_10.png)
