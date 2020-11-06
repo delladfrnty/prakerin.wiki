@@ -17,7 +17,7 @@ Subnet mask (desimal) : 255.255.255.0
 
 **Perhitungan IP Subnet**
 
-Prefix        Subnet mask 255.255.255.(256-jmlh IP)        Jumlah Ip         Jumlah host (Jumlah IP-2)
+Prefix                  Subnet mask 255.255.255.(256-jmlh IP)                  Jumlah Ip                   Jumlah host (Jumlah IP-2)
 
 /24                                255.255.255.0                                  256                                   254
 /25                               255.255.255.128                                 128                                   126
@@ -28,3 +28,22 @@ Prefix        Subnet mask 255.255.255.(256-jmlh IP)        Jumlah Ip         Jum
 /30                               255.255.255.252                                   4                                     2
 /31                               255.255.255.254                                   2                                     -
 /32                               255.255.255.255                                   1                                     -
+
+**Perhitungan Subnet**
+
+Rumus menghitung jumlah IP Address dalam subnet mask
+
+                                    **2'(32-n), dimana n = prefix subnet**
+
+1.) 192.168.50.1/24
+   2'(32-24) = 2'8 = 256 
+   Seluruh host = 256 - 2 = 254 (1 untuk broadcast dan 1 untuk network)
+   Network = 192.168.50.0
+   Broadcast = 192.168.50.255
+   Hostmin = 192.168.50.1
+   Hostmax = 192.168.50.254
+   Range IP yang aktif = 192.168.50.1 - 192.168.50.254
+   Subnetmask = 255.255.255.(256-256)
+                255.255.255.0
+
+
