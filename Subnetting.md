@@ -4,7 +4,9 @@ Subnetting adalah teknik memecah network (jaringan komputer) menjadi beberapa su
 Berikut ini adalah beberapa contoh hasil dari data subnetmask default dengan menggunakan cara notasi desimal bertitik.
 
 Kelas alamat : Kelas A
+
 Subnet mask (biner) : 11111111.00000000.00000000.00000000
+
 Subnet mask (desimal) : 255.0.0.0
 
 Kelas alamat : Kelas B
