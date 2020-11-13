@@ -4,9 +4,7 @@ Untuk kali ini, materi yang akan dipelajari adalah bagaimana cara mengganti perm
 pada file/folder dan owners (pemilik) melalui 'command line' disistem linux.
 Ada 2 perintah dasar yang bisa kalian gunakan untuk melakukan hal tersebut, yaitu: Chmod' dan 'Chown"
 
-
-
-    Jadi didalam linux kita akan menemukan 3 jenis atau kelas yang berbeda, yaitu:
+Jadi didalam linux kita akan menemukan 3 jenis atau kelas yang berbeda, yaitu:
 
 -  Owner : Pengguna yang membuat dan memiliki file / direktori
 
@@ -18,7 +16,7 @@ Ada 2 perintah dasar yang bisa kalian gunakan untuk melakukan hal tersebut, yait
 
 A . Chmod
 
-    Chmod adalah perintah yang digunakan untuk merubah hak akses atau permissions dari suatu dile atau folder. Perintah chmod akan memungkinkan kita untuk mengganti permission file/folder. Kita akan belajar bagaimana cara melakukannya hanya dengan menyertakan nomor - nomor secara bersamaan. Setiap tipe permissions memiliki nomornya masing - masing 
+Chmod adalah perintah yang digunakan untuk merubah hak akses atau permissions dari suatu dile atau folder. Perintah chmod akan memungkinkan kita untuk mengganti permission file/folder. Kita akan belajar bagaimana cara melakukannya hanya dengan menyertakan nomor - nomor secara bersamaan. Setiap tipe permissions memiliki nomornya masing - masing 
 
 R : Read : 4
 
@@ -95,7 +93,7 @@ Sebelum itu kita ketik ls -lah untuk mengecek terlebih dahulu
 
 B . Chown
 
-    Chown adalah perintah dilinux yang bisa menguba kepemilikkan suatu file/folder ke user lain. Saat kita memiliki file (contoh : Training_MB1.txt , Training_MB2.txt , Training_MB3.txt) dan kita ingin membuat owner dan grup file ini menjadi sesuai yang kalian inginkan.
+Chown adalah perintah dilinux yang bisa menguba kepemilikkan suatu file/folder ke user lain. Saat kita memiliki file (contoh : Training_MB1.txt , Training_MB2.txt , Training_MB3.txt) dan kita ingin membuat owner dan grup file ini menjadi sesuai yang kalian inginkan.
 
 Contoh : 
 
@@ -124,7 +122,7 @@ Kita coba untuk mengetik kalimat apa saja untuk file tersebut
 
 ![](https://1.bp.blogspot.com/-LepCbckpzPE/X61rzIFdIRI/AAAAAAAAAvk/kxMggkLRVnMqJ8fm2jPrSNreB1dNPNODACLcBGAsYHQ/s801/Screenshot_45.png)
 
-                           Jika sudah tekan Ctrl + O --> Ctrl + X --> Y 
+Jika sudah tekan Ctrl + O --> Ctrl + X --> Y 
 
 4. Selanjutnya kita lihat apakah kalimat yang kita ketik tersebut muncul atau tidak dengan perintah cat namafile.txt
 Contoh : cat Training_MB1.txt
@@ -150,7 +148,7 @@ Lakukan pengecekkan dengan perintah ls -lah disitu tertulis permissionnya -rw---
 
 ![](https://1.bp.blogspot.com/-OSRKSaZiu9w/X64GtXxjnBI/AAAAAAAAAwQ/qyKsJKvO8Q4tjb1QAoI8Y2SLzzHuG3pKwCLcBGAsYHQ/s802/Screenshot_67.png)
 
-             Kita coba untuk mengetik kalimat apa saja, setelah tekan Ctrl + O --> Ctrl + X --> Y 
+Kita coba untuk mengetik kalimat apa saja, setelah tekan Ctrl + O --> Ctrl + X --> Y 
 
 ![](https://1.bp.blogspot.com/-yRN92fkcOaQ/X64H4fSRHSI/AAAAAAAAAwo/P_iAM-w3kzUQQw-6L2JtBEESbg7KyNirwCLcBGAsYHQ/s804/Screenshot_68.png)
 
@@ -161,7 +159,7 @@ Jika tampilan seperti dibawah ini maka permission 600 / -rw-------- menandakan b
 
 ![](https://1.bp.blogspot.com/-Vgy8ik8AblI/X64GtYs-hkI/AAAAAAAAAwU/kxB94ZVYUA0ediQHCBDHPstlZu7AFyTUACLcBGAsYHQ/s488/Screenshot_66.png)
 
-                  Pemberitahuan diatas menandakan bahwa user tersebut tidak diberikan izin
+Pemberitahuan diatas menandakan bahwa user tersebut tidak diberikan izin
 
 9. Contoh yang lain sebagai berikut. Masuk kedalam folder yang telah ada file yang pernah kalian buat
 Perintah : cd namafolder/
