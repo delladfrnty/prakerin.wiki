@@ -1,7 +1,7 @@
 Assalamu'alaikum Wr.Wb
 
-    Untuk kali ini, materi yang akan dipelajari adalah
-bagaimana cara mengganti permissions pada file/folder dan owners (pemilik) melalui 'command line' disistem linux.
+Untuk kali ini, materi yang akan dipelajari adalah bagaimana cara mengganti permissions
+pada file/folder dan owners (pemilik) melalui 'command line' disistem linux.
 Ada 2 perintah dasar yang bisa kalian gunakan untuk melakukan hal tersebut, yaitu: Chmod' dan 'Chown"
 
 
