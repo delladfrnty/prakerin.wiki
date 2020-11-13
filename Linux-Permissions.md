@@ -65,9 +65,13 @@ lalu ketik perintah **ls -lah**, maka akan muncul seperi pada tampilan dibawah i
 ![](https://1.bp.blogspot.com/-sx7Ja39yxrE/X61X-5nHW-I/AAAAAAAAAu0/QFEX1uiZzUEjsIiuxDqfek-O0UONFuc1ACLcBGAsYHQ/s646/Screenshot_18.png)
 
 2. Ketik perintah **chmod 655 namafile.txt**
-    Contoh : **chmod 655 Training_MB1.txt**
-                   **chmod 655 Training_MB2.txt**
-                   **chmod 655 Training_MB3.txt**
+    Contoh : 
+**chmod 655 Training_MB1.txt**
+
+**chmod 655 Training_MB2.txt**
+
+**chmod 655 Training_MB3.txt**
+
 Kemudian ketik perintah **ls -lah** untuk mengeceknya, maka disitu telah berubah
 
 ![](https://1.bp.blogspot.com/-HUmecmurkeg/X61X-345QOI/AAAAAAAAAu4/JbkZOEtDATwWQqefNFbmSAGO81zKm-izwCLcBGAsYHQ/s654/Screenshot_19.png)
@@ -83,9 +87,12 @@ Sebelum itu kita ketik **ls -lah** untuk mengecek terlebih dahulu
 ![](https://1.bp.blogspot.com/-kGAUrW9ltPw/X61pGcDGcvI/AAAAAAAAAvI/xdWqNae4r1cggHim1EgZAoDC0Q8cuP-WwCLcBGAsYHQ/s655/Screenshot_20.png)
 
 4. Ketik perintah : **chmod 543 namafile.txt**
-    Contoh :  **chmod 543 Training_HRD1.txt**
-                    **chmod 543 Training_HRD2.txt**
-                    **chmod 543 Training_HRD3.txt**
+    Contoh : 
+**chmod 543 Training_HRD1.txt**
+
+**chmod 543 Training_HRD2.txt**
+
+**chmod 543 Training_HRD3.txt**
      
    Kemudian kita cek dengan perintah **ls -lah** 
 
@@ -124,15 +131,21 @@ Kita coba untuk mengetik kalimat apa saja untuk file tersebut
 Jika sudah tekan **Ctrl + O --> Ctrl + X --> Y**
 
 4. Selanjutnya kita lihat apakah kalimat yang kita ketik tersebut muncul atau tidak dengan perintah **cat namafile.txt**
+
 Contoh : **cat Training_MB1.txt**
+
 Jika tampilan seperti dibawah ini maka permission 655 / -rw-r-x-r-x menandakan bahwa user / pemilik dapat membaca, menulis dan tidak dapat mengeksekusi. Group dapat membaca, tidak dapat menulis dan dapat mengekseusi. Other dapat membaca, tidak dapat menulis dan dapat mengeksekusi
 
 ![](https://1.bp.blogspot.com/-oJaUhMo-cL4/X61rzTpiw5I/AAAAAAAAAvo/QSlL4VXcVpE1f-G-42I4pwKIGiMLUbtgACLcBGAsYHQ/s328/Screenshot_46.png)
 
 5. Contoh lainnya sebagai berikut. Masuk kedalam folder yang yang telah ada filenya yang sudah kalian buat. 
+
 Perintah : **cd namafolder/**
+
 Contoh : **cd manajer_keuangan/**
+
 Kemudian ketik perintah : **chown -R dellad:dellad /home/delladefrianty/manajer_keuangan**
+
 Lakukan pengecekkan dengan perintah **ls -lah** disitu tertulis permissionnya -rw------- yang mengartikan user / pemilik dapat membaca, menulis dan tidak dapat mengeksekusi. Group tidak dapat membaca, tidak dapat menulis dan tidak dapat mengeksekusi. Other tidak dapat membaca, tidak dapat menulis dan tidak dapat mengeksekusi
 
 ![](https://1.bp.blogspot.com/-52meyOUpNkg/X64E5qr7oOI/AAAAAAAAAwA/Hc4AX_ePDV4aIGIkaoUiCTRtaRMMJN_MACLcBGAsYHQ/s800/Screenshot_52.png)
@@ -152,7 +165,9 @@ Kita coba untuk mengetik kalimat apa saja, setelah tekan **Ctrl + O --> Ctrl + X
 ![](https://1.bp.blogspot.com/-yRN92fkcOaQ/X64H4fSRHSI/AAAAAAAAAwo/P_iAM-w3kzUQQw-6L2JtBEESbg7KyNirwCLcBGAsYHQ/s804/Screenshot_68.png)
 
 8. Selanjutnya kita lihat apakah kalimat yang kita ketik tersebut muncul atau tidak dengan perintah **cat namafile.txt**
+
 Contoh : **cat Training_K1.txt**
+
 Jika tampilan seperti dibawah ini maka permission 600 / -rw-------- menandakan bahwa user / pemilik dapat membaca, menulis dan tidak dapat mengeksekusi. Group tidak dapat membaca, tidak dapat menulis dan tidak dapat mengeksekusi. Other tidak dapat membaca, tidak dapat menulis dan tidak dapat mengeksekusi
 
 ![](https://1.bp.blogspot.com/-Vgy8ik8AblI/X64GtYs-hkI/AAAAAAAAAwU/kxB94ZVYUA0ediQHCBDHPstlZu7AFyTUACLcBGAsYHQ/s488/Screenshot_66.png)
@@ -160,9 +175,13 @@ Jika tampilan seperti dibawah ini maka permission 600 / -rw-------- menandakan b
 Pemberitahuan diatas menandakan bahwa user tersebut tidak diberikan izin
 
 9. Contoh yang lain sebagai berikut. Masuk kedalam folder yang telah ada file yang pernah kalian buat
+
 Perintah : **cd namafolder/**
+
 Contoh : **cd manajer_pemasaran/**
+
 Kemudian ketik perintah : **chown -R adiba:adiba /home/delladefrianty/manajer_pemasaran**
+
 Kemudian ketik perintah **ls -lah** disitu tertulis permissions -rwxrwxrwx yang menandakan bahwa user / pemilik dapat membaca, menulis dan mengeksekusi. Group dapat membaca, menulis dan mengeksekusi. Other dapat membaca, menulis dan mengeksekusi
 
 ![](https://1.bp.blogspot.com/-hn0Z0BfwtKY/X64KFoSpbHI/AAAAAAAAAw0/6svpW2FmR5ERAVZ9k8s2-8PARgvg2TcegCLcBGAsYHQ/s803/Screenshot_56.png)
@@ -178,7 +197,9 @@ Kemudian ketik perintah **ls -lah** disitu tertulis permissions -rwxrwxrwx yang 
 ![](https://1.bp.blogspot.com/-LbwSYFB3L84/X64LM3_FUQI/AAAAAAAAAxI/-iituUIbp7oU0g4ncByTP1quMq3RbtLtgCLcBGAsYHQ/s800/Screenshot_71.png)
 
 12. Kemudian kita lihat apakah kalimat yang kita ketik tersebut muncul atau tidak dengan perintah **cat namafile.txt**
+
 Contoh : **cat Training_MPS1.txt**
+
 Jika tampilan seperti dibawah ini maka permission 777 / -rwxrwxrwx yang menandakan bahwa user / pemilik dapat membaca, menulis dan mengeksekusi. Group dapat membaca, menulis dan mengekseusi. Other dapat membaca, menulis dan mengeksekusi
 
 ![](https://1.bp.blogspot.com/-oLrirBDFnew/X64LNwEPc7I/AAAAAAAAAxM/YmCneS_SstgtNa_0jhmMATnSWAJGGsOawCLcBGAsYHQ/s518/Screenshot_72.png)
