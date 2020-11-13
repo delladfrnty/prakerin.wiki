@@ -65,7 +65,8 @@ lalu ketik perintah **ls -lah**, maka akan muncul seperi pada tampilan dibawah i
 ![](https://1.bp.blogspot.com/-sx7Ja39yxrE/X61X-5nHW-I/AAAAAAAAAu0/QFEX1uiZzUEjsIiuxDqfek-O0UONFuc1ACLcBGAsYHQ/s646/Screenshot_18.png)
 
 2. Ketik perintah **chmod 655 namafile.txt**
-    Contoh : 
+   
+Contoh : 
 **chmod 655 Training_MB1.txt**
 
 **chmod 655 Training_MB2.txt**
@@ -87,7 +88,8 @@ Sebelum itu kita ketik **ls -lah** untuk mengecek terlebih dahulu
 ![](https://1.bp.blogspot.com/-kGAUrW9ltPw/X61pGcDGcvI/AAAAAAAAAvI/xdWqNae4r1cggHim1EgZAoDC0Q8cuP-WwCLcBGAsYHQ/s655/Screenshot_20.png)
 
 4. Ketik perintah : **chmod 543 namafile.txt**
-    Contoh : 
+
+Contoh : 
 **chmod 543 Training_HRD1.txt**
 
 **chmod 543 Training_HRD2.txt**
