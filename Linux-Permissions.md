@@ -66,7 +66,8 @@ lalu ketik perintah **ls -lah**, maka akan muncul seperi pada tampilan dibawah i
 
 2. Ketik perintah **chmod 655 namafile.txt**
    
-Contoh : 
+Contoh :
+ 
 **chmod 655 Training_MB1.txt**
 
 **chmod 655 Training_MB2.txt**
@@ -90,6 +91,7 @@ Sebelum itu kita ketik **ls -lah** untuk mengecek terlebih dahulu
 4. Ketik perintah : **chmod 543 namafile.txt**
 
 Contoh : 
+
 **chmod 543 Training_HRD1.txt**
 
 **chmod 543 Training_HRD2.txt**
