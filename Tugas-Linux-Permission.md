@@ -2,14 +2,20 @@
 
 
 
-Divisi 1 
+*Divisi 1 
+
 Group : Manajer UX/UI
+
 Folder : UI/UX
+
 User : 5
 
-Divisi 2 
+*Divisi 2 
+
 Group : Pantry
+
 Folder : asisten OB/OG
+
 User : 5
 
 **A. Divisi 1**
