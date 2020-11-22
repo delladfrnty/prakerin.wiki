@@ -1,4 +1,4 @@
-  GitHub adalah sebauh situs yang menyediakan layanan hosting remote repository ( dengan menggunakan git ) sehingga anggota tim bisa saling bekerja sama dalam membangun sebuah program denan mudah. Cukup push untuk mensubmit dan fecth untuk mengunduh pemutakhiran. GitHub menawarkan paket gratis untuk Project Open Source dan uga komersial
+   GitHub adalah sebauh situs yang menyediakan layanan hosting remote repository ( dengan menggunakan git ) sehingga anggota tim bisa saling bekerja sama dalam membangun sebuah program denan mudah. Cukup push untuk mensubmit dan fecth untuk mengunduh pemutakhiran. GitHub menawarkan paket gratis untuk Project Open Source dan uga komersial
 
 
 Membuat file!!!
