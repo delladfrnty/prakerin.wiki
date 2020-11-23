@@ -42,7 +42,7 @@ Dan seperti ini tampilannya
 
 ![](https://1.bp.blogspot.com/-9Ye5CPy0vek/X7vJ332neoI/AAAAAAAAA3U/uwVArOlUDQ4j-PAVELqq9RDuvB9m3m1NgCLcBGAsYHQ/s798/Screenshot_13.png)
 
-10. Kia keluar dari folder sites-available dengan perintah cd .. dan masukkan perintah ls -lah untuk menampilkan seluruh file
+10. Kita keluar dari folder sites-available dengan perintah cd .. dan masukkan perintah ls -lah untuk menampilkan seluruh file
 
 ![](https://1.bp.blogspot.com/-15BHuHVkaBQ/X7vJ4i4Ab0I/AAAAAAAAA3c/iDxgams4Z1kEMN6rFbPv4C_F1LnHiG7dwCLcBGAsYHQ/s760/Screenshot_14.png)
 
