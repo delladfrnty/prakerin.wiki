@@ -36,7 +36,7 @@
 
 ![](https://1.bp.blogspot.com/-89JBuokmGn8/X7_Ta_QOEUI/AAAAAAAAA5E/7ZC0zhXSUH4EhoutnWaWT9ILcytTS_KwwCLcBGAsYHQ/s571/Screenshot_22.png)
 
-10. Gunakan tag html untuk membuat teks, masukkan perintah **<h1> kalimat apa saja yang ingin kalian ketik </h1>**
+10. Gunakan tag html untuk membuat teks, masukkan perintah seperti pada tampilan dibawah ini
 
 ![](https://1.bp.blogspot.com/-k6X2q2EhKDQ/X7_UOYYocjI/AAAAAAAAA5Q/XYNKieBqIsAn7l6dki6Z1NK8EQBR7LkLwCLcBGAsYHQ/s803/Screenshot_50.png)
 
@@ -52,7 +52,7 @@
 
 ![](https://1.bp.blogspot.com/-1hC2YFE_-ZE/X7_VKr4sopI/AAAAAAAAA5o/p9YYR9yg558c7mW8n2xqtGOxRtEjH6-qQCLcBGAsYHQ/s596/Screenshot_26.png)
 
-14. Gunakan tag html untuk membuat teks, masukkan perintah **<h1> kalimat apa saja yang kalian inginkan </h1>**
+14. Gunakan tag html untuk membuat teks, masukkan perintah seperti tampilan dibawah ini
 
 ![](https://1.bp.blogspot.com/-OzHxj5a0fCw/X7_VzUKm_gI/AAAAAAAAA5w/cTKNHyt6ie44wHvLw0kwD69HoQruWgqcQCLcBGAsYHQ/s799/Screenshot_51.png)
 
