@@ -14,7 +14,7 @@ Adapun rumus yang digunakan adalah :
 
 ![](https://1.bp.blogspot.com/-4sghZ66Jwmw/YCvyHFAemdI/AAAAAAAABCA/h8GgS8NY2AI4I4pO2nGA4HSl96wOluScgCLcBGAsYHQ/s991/Screenshot_1.png)
 
-* ** Mencari Nilai Tertinggi**
+* **Mencari Nilai Tertinggi**
 Pada sel G4, masukkan rumus **=MAX(C4:F4)** jika sudah, drag hasilnya hingga sel G14.
 
 ![](https://1.bp.blogspot.com/-KGiEzy6QNs0/YCvyG3d1QxI/AAAAAAAABB4/-HlDz53hhh0xQwePwnxLvnN9vq_mJD_NgCLcBGAsYHQ/s993/Screenshot_2.png)
