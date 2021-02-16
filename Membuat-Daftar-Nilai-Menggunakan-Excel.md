@@ -10,7 +10,7 @@ Adapun rumus yang digunakan adalah :
 * Untuk mencari rata - rata nilai menggunakan rumus **=AVERAGE(drag nilai dari MTK-IPA)**
 * Dan untuk mencari keterangan menggunakan rumus **=IF(jumlah nilai>300,"LULUS","GAGAL")**
 
-**Contoh Soal **
+**Contoh Soal**
 
 ![](https://1.bp.blogspot.com/-4sghZ66Jwmw/YCvyHFAemdI/AAAAAAAABCA/h8GgS8NY2AI4I4pO2nGA4HSl96wOluScgCLcBGAsYHQ/s991/Screenshot_1.png)
 
