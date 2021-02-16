@@ -1,7 +1,7 @@
 ![](https://1.bp.blogspot.com/-fNcX2EYFsgk/YCuLfSOSdkI/AAAAAAAAA-4/plyjtBjkA9grbNa_vyVnvidWmoFr5FRqACLcBGAsYHQ/s236/Excel-Logo.jpg)
 
 
-*VLOOKUP*
+*VLOOKUP
 
  VLOOKUP digunakan untuk menampilkan data dari sebuah tabel yang disusun dalam format vertikal.
 
