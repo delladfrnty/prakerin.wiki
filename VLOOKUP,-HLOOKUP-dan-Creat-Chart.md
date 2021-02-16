@@ -2,6 +2,7 @@
 
 
 *VLOOKUP*
+
  VLOOKUP digunakan untuk menampilkan data dari sebuah tabel yang disusun dalam format vertikal.
 
 Bentuk penulisan fungsinya yaitu :
@@ -11,6 +12,7 @@ Bentuk penulisan fungsinya yaitu :
 =Vlookup(nilai kunci,letak table,nomor kolom)
 
 *HLOOKUP*
+
  HLOOKUP adalah fungsi yang digunakan untuk mengambil suatu nilai dari tabel lain yang akan dijadikan referensi dengan membaca data secara horisontal.
 
 Bentuk penulisan fungsinya yaitu :
