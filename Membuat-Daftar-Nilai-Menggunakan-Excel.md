@@ -19,12 +19,12 @@ Pada sel G4, masukkan rumus **=MAX(C4:F4)** jika sudah, drag hasilnya hingga sel
 
 ![](https://1.bp.blogspot.com/-KGiEzy6QNs0/YCvyG3d1QxI/AAAAAAAABB4/-HlDz53hhh0xQwePwnxLvnN9vq_mJD_NgCLcBGAsYHQ/s993/Screenshot_2.png)
 
-* **Mencari Nilai Terendah**
+***Mencari Nilai Terendah**
 Pada sel H4, masukkan rumus **=MIN(C4:F4)** jika sudah, drag hasilnya hingga sel H14
 
 ![](https://1.bp.blogspot.com/-zawKVEAEoko/YCvyGzcZPBI/AAAAAAAABB8/fbplItKLY2wVSIb3vEHe2dPAtMDp5H0kQCLcBGAsYHQ/s993/Screenshot_3.png)
 
-* **Mencari Rata - rata Nilai**
+***Mencari Rata - rata Nilai**
 Pada sel J4, masukkan rumus** =AVERAGE(C4:F4) **kemudian drag hasilnya hingga sel J14
 
 ![](https://1.bp.blogspot.com/-Aq5M5tpxqTg/YCv10XRAe1I/AAAAAAAABC0/pFDWBhZow-QFDfEBjeuUGUJdCUvJo-X_wCLcBGAsYHQ/s989/Screenshot_8.png)
