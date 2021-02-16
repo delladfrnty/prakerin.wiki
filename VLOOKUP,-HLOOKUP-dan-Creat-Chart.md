@@ -29,7 +29,7 @@ Bukalah Ms. Office Excel anda lalu ketikkan soal dibawah ini :
 
 **1. Menghitung Gaji Pokok**
 
-    Untuk menghitung gaji pokok gunakan fungsi vlookup di sel D5. Setelah mengisi formula disel D5, copy formula atau drag hingga sel D9. Bentuk penulisan fungsinya sama dengan yang telah dijelaskan sebelumnya, yaitu **=VLOOKUP(lookup_table, table_array, col_index_num)**
+Untuk menghitung gaji pokok gunakan fungsi vlookup di sel D5. Setelah mengisi formula disel D5, copy formula atau drag hingga sel D9. Bentuk penulisan fungsinya sama dengan yang telah dijelaskan sebelumnya, yaitu **=VLOOKUP(lookup_table, table_array, col_index_num)**
 
 * **lookup_value**, diisi dengan nilai sebagai dasar (nilai kunci) pembacaan tabel data. 
 * **table_ array** merupakan range data yang disusun tegak atau vertikal yang berfungsi sebagai tabel bantu yang akan dibaca
@@ -41,7 +41,7 @@ Rumus untuk penulisan di sel D5 **=VLOOKUP(B5,B15:E17,2)** kemudian copy hingga 
 
 **2. Menghitung Tunjangan**
 
-    Untuk menghitung tunjangan gunakan fungsi VLOOKUP di sel E5. Setelah mengisi formula di sel E5, copy formula atau drag hingga sel E9.
+Untuk menghitung tunjangan gunakan fungsi VLOOKUP di sel E5. Setelah mengisi formula di sel E5, copy formula atau drag hingga sel E9.
 
 Rumus untuk penulisan di E5 **=VLOOKUP(B5,B15:E17,3)** kemudian copy hingga sel E9
 
@@ -49,7 +49,7 @@ Rumus untuk penulisan di E5 **=VLOOKUP(B5,B15:E17,3)** kemudian copy hingga sel 
 
 **3. Menghitung Transportasi**
 
-    Gunakan fungsi VLOOKUP di sel F5. Setelah mengisi formula di sel F5, copy formula atau drag hingga F9.
+Gunakan fungsi VLOOKUP di sel F5. Setelah mengisi formula di sel F5, copy formula atau drag hingga F9.
 
 Rumus untuk penulisan di sel F5 **=VLOOKUP(B5,B15:E17,4)** kemudian copy hingga sel F9
 
@@ -57,7 +57,7 @@ Rumus untuk penulisan di sel F5 **=VLOOKUP(B5,B15:E17,4)** kemudian copy hingga 
 
 **4. Menghitung Total Gaji**
 
-    Untuk menghitung total gaji gunakan fungsi SUM di sel G5, penulisan rumusnya **=SUM(D5:F5)**. Setelah mengisi formula disel G5, copy formula atau drag hingga sel G9.
+Untuk menghitung total gaji gunakan fungsi SUM di sel G5, penulisan rumusnya **=SUM(D5:F5)**. Setelah mengisi formula disel G5, copy formula atau drag hingga sel G9.
 
 Rumus penulisn untuk sel G5 **=SUM(D5:F5)** atau **=D5+E5+F5** kemudian copy hingga sel G9
 
@@ -65,7 +65,7 @@ Rumus penulisn untuk sel G5 **=SUM(D5:F5)** atau **=D5+E5+F5** kemudian copy hin
 
 **5. Menghitung Pajak**
 
-    Untuk menghitung pajak gunakan fungsi HLOOKUP disel H5, copy formula atau drag hingga sel H9
+Untuk menghitung pajak gunakan fungsi HLOOKUP disel H5, copy formula atau drag hingga sel H9
 
 Rumus untuk penulisan di sel H5 **=HLOOKUP(B5,G14:I15,2)*D5** kemudian copy hingga sel H9
 
@@ -73,7 +73,7 @@ Rumus untuk penulisan di sel H5 **=HLOOKUP(B5,G14:I15,2)*D5** kemudian copy hing
 
 **6. Menghitung Gaji Bersih**
 
-    Untuk menghitung gaji bersih, gunakan fungsi SUM di sel I5, kemudian copy formula atau drag hingga sel I9.
+Untuk menghitung gaji bersih, gunakan fungsi SUM di sel I5, kemudian copy formula atau drag hingga sel I9.
 
 Rumus penulisan untuk sel I5 **=SUM(G5-H5)** atau dengan **=G5-H5** kemudian copy hingga sel I9
 
@@ -81,7 +81,7 @@ Rumus penulisan untuk sel I5 **=SUM(G5-H5)** atau dengan **=G5-H5** kemudian cop
 
 **7. Menghitung Total**
 
-    Langkah perhitungan terakhir adalah menghitung total masing - masing bagian yang telah dikerjakan sebelumnya, dengan menggunakan fungsi SUM pada sel D10
+Langkah perhitungan terakhir adalah menghitung total masing - masing bagian yang telah dikerjakan sebelumnya, dengan menggunakan fungsi SUM pada sel D10
 
 Rumus penulisan untuk :
 **sel D10 =SUM(D5:D9)**
