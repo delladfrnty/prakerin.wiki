@@ -1,4 +1,4 @@
-# Rumus IF
+### Rumus IF
 
 Fungsi IF atau rumus IF adalah salah satu fungsi excel dalam kategori atau kelompok logical yang sering digunakan untuk melakukan uji logika tertentu pada rumus microsoft excel.
 
