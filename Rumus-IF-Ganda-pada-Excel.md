@@ -4,7 +4,7 @@ Fungsi IF atau rumus IF adalah salah satu fungsi excel dalam kategori atau kelom
 
 Rumus Excel IF akan menghasilkan sebuah nilai tertentu jika kondisi yang kita tentukan untuk dievaluasi terpenuhi (TRUE) dan akan menghasilkan nilai lainnya apabila uji logika atau kondisi itu terpenuhi (FALSE).
 
-# IF Ganda / Multi
+### IF Ganda / Multi
 
 Rumus IF ganda / multi adalah jenis rumus logika IF yang terdiri dari 2 atau lebih IF dalam penulisan rumus.
 
