@@ -1,4 +1,4 @@
-[ Rumus IF]
+[https://github.com/delladfrnty/prakerin/wiki/Rumus-IF-Ganda-pada-Excel/_edit](https://github.com/delladfrnty/prakerin/wiki/Rumus-IF-Ganda-pada-Excel/_edit)
 
 Fungsi IF atau rumus IF adalah salah satu fungsi excel dalam kategori atau kelompok logical yang sering digunakan untuk melakukan uji logika tertentu pada rumus microsoft excel.
 
