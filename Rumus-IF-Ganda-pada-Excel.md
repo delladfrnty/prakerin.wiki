@@ -30,6 +30,6 @@ Bentuk penulisan rumus : **=IF(J4>80,"BAIK",IF(J4>78,"CUKUP","KURANG"))** jika s
 
 ![](https://1.bp.blogspot.com/-qm_MjbMFApY/YC6yZieyDbI/AAAAAAAABDo/5P0B-vqk4xcyn44WqG9B7dpB0ct3AqcWACLcBGAsYHQ/s1267/Screenshot_9.png)
 
-Contoh Hailnya Seperti ini..
+Contoh HaSilnya Seperti ini..
 
 ![](https://1.bp.blogspot.com/-XjpxHbLupLQ/YC6yu1NJ8EI/AAAAAAAABDw/WgybJccb-g8c1h1ZbgDdLS9J28cCDPGHQCLcBGAsYHQ/s1082/Screenshot_10.png)
