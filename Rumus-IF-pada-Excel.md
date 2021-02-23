@@ -4,7 +4,7 @@ Fungsi IF atau rumus IF adalah salah satu fungsi excel dalam kategori atau kelom
 
 Rumus Excel IF akan menghasilkan sebuah nilai tertentu jika kondisi yang kita tentukan untuk dievaluasi terpenuhi (TRUE) dan akan menghasilkan nilai lainnya apabila uji logika atau kondisi itu terpenuhi (FALSE).
 
-###IF Bertingkat
+### IF Bertingkat
 
 Rumus IF bertingkat yaitu dengan menggunakan IF Excel sebagai argument dari rumus IF lainnya. Fungsi ini sering juga disebut sebagai fungsi pengambilan keputusan, dimana kita menetapkan rule / aturan dalam menentukan nilai yang berbeda, sehingga nilai tersebut akan dikelompokkan sesuai dengan batasan yang telah ditentukan.
 
