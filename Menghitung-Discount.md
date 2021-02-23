@@ -12,7 +12,7 @@ Jawab :
 
 ![](https://1.bp.blogspot.com/-GxVA8BkbUdo/YDUjOwatjpI/AAAAAAAABFs/O8qCvlEKVe8hekfNLE0lAxhvvLdy4_wIQCLcBGAsYHQ/s1030/Screenshot_2.png)
 
-* Untuk menentukan harga setelah diskon atau harga akhir yang harus dibayar, gunakan rumus** harga asli dikurang besar diskon** atau **=A2-C2**, jika sudah lakukan drag dari D2 hingga D5
+* Untuk menentukan harga setelah diskon atau harga akhir yang harus dibayar, gunakan rumus **harga asli dikurang besar diskon** atau **=A2-C2**, jika sudah lakukan drag dari D2 hingga D5
 
 ![](https://1.bp.blogspot.com/-VHDBLUtWOz0/YDUkEo49JnI/AAAAAAAABF0/1C5_ji2DcJ06nJuUjR-1LCOjAOQAEiEwQCLcBGAsYHQ/s1024/Screenshot_3.png)
 
@@ -26,7 +26,7 @@ Hasilnya ...
 
 Jawab :
 
-* Untuk menghitung total produk, gunakan rumus** jumlah dikali harga** atau **G5*H5**
+* Untuk menghitung total produk, gunakan rumus **jumlah dikali harga** atau **G5*H5**
 
 ![](https://1.bp.blogspot.com/-HfNN7J3_vLg/YDUnRo235CI/AAAAAAAABGk/Tig6IZYV3AkLTFVxmS-kdb9FYZSQEDcGgCLcBGAsYHQ/s688/Screenshot_6.png)
 
