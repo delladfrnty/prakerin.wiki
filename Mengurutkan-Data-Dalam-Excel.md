@@ -40,8 +40,8 @@ Contoh menyortir atau mengurutkan data
 
 4. Mengurutkan Tanggal dan Waktu :
 * Pilih sel yang menunjukan tanggal / waktu (kolom B)
-* Pada tab data, dalam grup sort & filter, klik ![](https://1.bp.blogspot.com/-ixmAMHKKK6E/YDaun4I-QDI/AAAAAAAABJY/Q6u0sM8EZkwsLSPtd-b8unbrwQwZdHjpQCLcBGAsYHQ/s21/sort.gif)(sort oldes to newest) untuk melakukan pengurutan tanggal dan waktu terlama ke tanggal dan waktu terbaru
-* Klik ![](https://1.bp.blogspot.com/-FkUzHyZlj8E/YDau9gbGxxI/AAAAAAAABJg/xKLyqMMz2Mo6U5CXEQTP0Lr2-tS-j15TgCLcBGAsYHQ/s21/filter.gif)(sort newest to oldest) untuk melakukan pengurutan tanggal dan waktu terbaru ke tanggal dan waktu terlama
+* Pada tab data, dalam grup sort & filter, klik ![](https://1.bp.blogspot.com/-ixmAMHKKK6E/YDaun4I-QDI/AAAAAAAABJY/Q6u0sM8EZkwsLSPtd-b8unbrwQwZdHjpQCLcBGAsYHQ/s21/sort.gif) (sort oldes to newest) untuk melakukan pengurutan tanggal dan waktu terlama ke tanggal dan waktu terbaru
+* Klik ![](https://1.bp.blogspot.com/-FkUzHyZlj8E/YDau9gbGxxI/AAAAAAAABJg/xKLyqMMz2Mo6U5CXEQTP0Lr2-tS-j15TgCLcBGAsYHQ/s21/filter.gif) (sort newest to oldest) untuk melakukan pengurutan tanggal dan waktu terbaru ke tanggal dan waktu terlama
 
 ![](https://1.bp.blogspot.com/-0aJz55jYNAI/YDauLMwHR3I/AAAAAAAABJA/LJwo6LWk5QIBY7B6YIryrY6tHC6-9IXBgCLcBGAsYHQ/s1335/Screenshot_10.png)
 
