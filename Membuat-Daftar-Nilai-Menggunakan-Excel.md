@@ -4,9 +4,9 @@ Materi selanjutnya yaitu menyelesaikan soal excel mengenai Daftar Nilai Ujian Ak
 
 Adapun rumus yang digunakan adalah :
 
-* Untuk mencari nilai tertinggi menggunakan rumus** =MAX(drag nilai dari MTK-IPA)**
+* Untuk mencari nilai tertinggi menggunakan rumus **=MAX(drag nilai dari MTK-IPA)**
 * Untuk mencari nilai terendah menggunakan rumus **=MIN(drag nilai dari MTK-IPA)**
-* Untuk mencari jumlah nilai menggunakan rumus** =SUM(drag nilai dari MTK-IPA)**
+* Untuk mencari jumlah nilai menggunakan rumus **=SUM(drag nilai dari MTK-IPA)**
 * Untuk mencari rata - rata nilai menggunakan rumus **=AVERAGE(drag nilai dari MTK-IPA)**
 * Dan untuk mencari keterangan menggunakan rumus **=IF(jumlah nilai>300,"LULUS","GAGAL")**
 
@@ -25,7 +25,7 @@ Pada sel H4, masukkan rumus **=MIN(C4:F4)** jika sudah, drag hasilnya hingga sel
 ![](https://1.bp.blogspot.com/-zawKVEAEoko/YCvyGzcZPBI/AAAAAAAABB8/fbplItKLY2wVSIb3vEHe2dPAtMDp5H0kQCLcBGAsYHQ/s993/Screenshot_3.png)
 
 * **Mencari Rata - rata Nilai**
-Pada sel J4, masukkan rumus** =AVERAGE(C4:F4) **kemudian drag hasilnya hingga sel J14
+Pada sel J4, masukkan rumus **=AVERAGE(C4:F4)** kemudian drag hasilnya hingga sel J14
 
 ![](https://1.bp.blogspot.com/-Aq5M5tpxqTg/YCv10XRAe1I/AAAAAAAABC0/pFDWBhZow-QFDfEBjeuUGUJdCUvJo-X_wCLcBGAsYHQ/s989/Screenshot_8.png)
 
