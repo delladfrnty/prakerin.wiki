@@ -10,7 +10,7 @@ Contoh menyortir atau mengurutkan data
 ![](https://1.bp.blogspot.com/-IQr1LKaZ0_I/YDaqKyzeDwI/AAAAAAAABHc/spLRVDFeB28hNmXGI6Tda67StBK_AKqPgCLcBGAsYHQ/s1332/Screenshot_1.png)
 
 1. Hitunglah total pembelanjaan barang tersebut dengan menggunakan rumus aritmatika perkalian.
-=Harga dikali Barang atau =H2*G2
+**=Harga dikali Barang atau =H2*G2**
 
 ![](https://1.bp.blogspot.com/-8iRb0kezWeM/YDaqraAriHI/AAAAAAAABHo/C1WkbdcgyeQDSDmkYQ-6uSS4vq4-RQ1xwCLcBGAsYHQ/s1335/Screenshot_2.png)
 
