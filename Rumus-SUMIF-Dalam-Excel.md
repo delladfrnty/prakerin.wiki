@@ -12,6 +12,9 @@ Rumus fungsi SUMIF merupakan gabungan dari 2 fungsi Excel yaitu SUM dan IF. SUM 
 
 * **=SUMIF(B5:B11,100)** rumus tersebut digunakan untuk menjumlahkan setiap sel yang bernilai 100 pada range B5:B11
 * **=SUMIF(B5:B11,">100")** rumus tersebut digunakan untuk menjumlahkan setiap sel yang bernilai lebih dari 100 pada range B2:B11
+
 _**Angka yang lebih dari 100 pada range B5:B11 adalah 200+300+200 = 700**_
+
 * **=SUMIF(B5:B11,"<100")** rumus tersebut digunakan untuk menjumlahkan setiap sel yang bernilai kurang dari 100 pada range B5:B11
+
 _**Angka yang kurang dari 100 pada range B5:B11 adalah 50+50 = 100**_
