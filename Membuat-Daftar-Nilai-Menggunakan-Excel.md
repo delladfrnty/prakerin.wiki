@@ -24,6 +24,11 @@ Pada sel H4, masukkan rumus **=MIN(C4:F4)** jika sudah, drag hasilnya hingga sel
 
 ![](https://1.bp.blogspot.com/-zawKVEAEoko/YCvyGzcZPBI/AAAAAAAABB8/fbplItKLY2wVSIb3vEHe2dPAtMDp5H0kQCLcBGAsYHQ/s993/Screenshot_3.png)
 
+* **Mencari Jumlah Nilai**
+Pada sel I4, masukkan rumus =SUM(C4:F4) kemudian drag hasilnya hingga sel I14
+
+![](https://1.bp.blogspot.com/-vDIK6Y5y9tU/YCvyIEbS5fI/AAAAAAAABCE/z74VPgHymRgoEq2gW5YDvN9nUU-9j6WdgCLcBGAsYHQ/s993/Screenshot_4.png)
+
 * **Mencari Rata - rata Nilai**
 Pada sel J4, masukkan rumus **=AVERAGE(C4:F4)** kemudian drag hasilnya hingga sel J14
 
